@@ -29,7 +29,6 @@ The objective of this project was to design a compact inspection robot capable o
 - Three-arm wall-pressed robot configuration
 - Rocker-bogie suspension for improved surface adaptability
 - Passive spring-loaded radial expansion mechanism
-- Nine-wheel locomotion system
 - Force and torque analysis for motor selection
 - Spring design calculations
 - Bending stress analysis of the robot arm
@@ -52,7 +51,7 @@ The mechanical design was validated through analytical calculations and simulati
 
 The project includes:
 
-- Locomotion force calculations
+- Force calculations
 - Motor torque estimation
 - Rolling resistance analysis
 - Inclined pipe analysis
@@ -110,13 +109,7 @@ In-Pipe-Inspection-Robot/
 
 ![Orthographic View](images/orthographic-view.png)
 
-### Exploded View
 
-*(Optional)*
-
-### FEA Results
-
-*(Optional)*
 
 ---
 
