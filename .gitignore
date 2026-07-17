@@ -1,0 +1,32 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# SolidWorks specific
+*.bak
+*.bkp
+*.bck
+*.lck
+*.001
+*.002
+*.003
+*.log
+*.err
+*.swb
+~$*
+~*
+
+# IDEs / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build / Output
+build/
+bin/
